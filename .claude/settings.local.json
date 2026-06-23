@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git -C /Users/panchengshun/Desktop/git status)",
+      "Bash(gh auth *)"
+    ]
+  }
+}
